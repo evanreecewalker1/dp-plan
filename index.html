@@ -1,0 +1,116 @@
+<!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><title>Dependable HQ: the plan and the new look</title>
+<meta name="claude:search" content="A plain-English development plan for a renovation company's new office system and iPhone app, with phases, dates, decisions, costs and risks. Links to a clickable preview of the app and web hub screens and the roadmap of what is coming.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>
+@page{size:A4;margin:16mm 16mm 18mm}@media screen{body{font-size:16px}}.cta{display:inline-block;background:#427A59;color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:10px;margin:6px 0 4px}
+body{max-width:900px;margin:0 auto!important;padding:24px 18px;font:10.5pt/1.5 -apple-system,"Helvetica Neue",Arial,sans-serif;color:#1d1d1f;margin:0}
+h1{font-size:22pt;margin:0 0 4px;color:#2c4a37}h2{font-size:14pt;margin:22px 0 8px;color:#2c4a37;border-bottom:2px solid #dfe8e2;padding-bottom:4px}
+h3{font-size:11.5pt;margin:14px 0 6px}.sub{color:#555;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:9.5pt}th,td{text-align:left;vertical-align:top;padding:6px 7px;border-bottom:1px solid #e4e4e4}
+th{background:#f1f5f2;font-weight:600}.box{background:#f4f7f5;border-left:4px solid #427A59;padding:10px 14px;margin:10px 0;border-radius:4px}
+.warn{background:#fff6e3;border-left-color:#d8a444}ul{margin:6px 0 10px;padding-left:20px}li{margin:3px 0}.pb{page-break-before:always}
+.small{font-size:9pt;color:#555}</style></head><body>
+
+<h1>Dependable HQ: the development plan</h1>
+<p class="sub">For Chris and Evan to agree before full development starts · 19 December 2026</p>
+
+<div class="box"><b>In one sentence:</b> Chris moves from Dependable Field, the laptop assistant and the vault onto <b>one system, on one switch-over day</b>: a proper iPhone app, a full web hub, his business phone line through Twilio, and his assistant running in the cloud. Target switch-over: <b>Sunday 21 March 2027</b> (range 14 March to 11 April).</div>
+
+<p><a class="cta" href="final-app.html">See the finished app: everything it will do &rarr;</a><br><span class="small">The end-state iPhone app, fully designed: the office manager, calls and texts, approvals, receipts, job pages, Ten Day Kitchen, plus phase 1 and the finished app side by side.</span></p>
+<p><a class="cta" style="background:#2c4a37" href="prototype.html">Open the clickable preview of the new app and web hub &rarr;</a><br><span class="small">See what the 8 January preview looks like, plus &ldquo;What&rsquo;s coming&rdquo; and the 2027 roadmap.</span></p>
+<h2>1. What Chris gets on switch-over day</h2>
+<ul>
+<li><b>The iPhone app</b> (delivered through TestFlight), showing features in stages and growing as new "staff" (agents) are added.</li>
+<li><b>The web hub</b>: fully featured and transparent, so he can see everything.</li>
+<li><b>His own business number</b>, moved to Twilio, with calls and texts in the system.</li>
+<li><b>"The brain"</b>: his assistant's routines and vault running in the cloud. The laptop polling stops.</li>
+<li><b>Everything Field does today</b> (tasks, hours, costs, pickups, deficiencies, floor plans, receipts), with his records imported.</li>
+</ul>
+
+<h2>2. Decisions already agreed</h2>
+<table><tr><th style="width:32%">Topic</th><th>Decision</th></tr>
+<tr><td>One system</td><td>Built on Dependable HQ, in the cloud. Everything the assistant, the vault and Field do today comes across.</td></tr>
+<tr><td>Phone app</td><td>A proper native iPhone app (TestFlight), because agents calling Chris, and his calls out, are essential.</td></tr>
+<tr><td>Who uses it</td><td>Chris. The plan is built entirely around him.</td></tr>
+<tr><td>Agents and calls</td><td><b>Hard rule: agents only ever call Chris.</b> They never call a client, trade or anyone else. This is enforced in the system itself, and any attempt alerts Evan.</td></tr>
+<tr><td>Phone number</td><td>Chris's existing number moves to Twilio and becomes the business line. A small business-line service goes live early in Chris's own account (with his yes), so from the day the number moves his outgoing calls show the business number.</td></tr>
+<tr><td>Sign-in</td><td>Microsoft sign-in (his Microsoft 365 account), on web and phone.</td></tr>
+<tr><td>Receipts</td><td>Chris's photo-to-receipt process works well, so it replaces HQ's version.</td></tr>
+<tr><td>Where it runs</td><td>The live system runs in Chris's own Cloudflare account. Building and testing happens on Evan's test site first.</td></tr>
+<tr><td>Data</td><td>A fresh, complete import from Chris's system at switch-over. Old copies aren't used.</td></tr>
+<tr><td>Pace</td><td>We build ahead, but each new thing reaches Chris only once the previous one is in daily use.</td></tr>
+</table>
+
+<h2 class="pb">3. The phases</h2>
+<table><tr><th style="width:5%">#</th><th style="width:26%">Phase</th><th>What Chris gets</th><th style="width:22%">Rough effort</th></tr>
+<tr><td>0</td><td>Take stock</td><td>One combined roadmap (his PRD and this plan merged)</td><td>1–2 weeks</td></tr>
+<tr><td>1</td><td>Foundations (test site)</td><td>Nothing visible yet: the safety groundwork, including the "agents only call Chris" lock</td><td>3 weeks</td></tr>
+<tr><td>2</td><td>The brain, in shadow</td><td>A cloud copy of his daily outputs running alongside the laptop, to prove it matches or beats it</td><td>4 weeks</td></tr>
+<tr><td>3</td><td>Web hub</td><td>Everything Field does, on the web, plus the new receipts flow</td><td>4 weeks</td></tr>
+<tr><td>4</td><td>iPhone app and business line</td><td>The app with calling; calls and texts tested on a test number; his number's move submitted</td><td>5–6 weeks</td></tr>
+<tr><td><b>C</b></td><td><b>Switch-over</b></td><td><b>Everything live on one Sunday</b>, his number moved</td><td>1 week + 2-week watch</td></tr>
+<tr><td>5</td><td>Approvals inbox</td><td>Email that needs him, with drafts, sent from his own mailbox</td><td>3 weeks</td></tr>
+<tr><td>6</td><td>Voice: the office manager</td><td>Talk to the office manager; it calls him back (and only him) with its own ringtone</td><td>4 weeks</td></tr>
+<tr><td>7</td><td>Jobs grid</td><td>A sortable desktop job grid with estimates, trade agreements and a document writer</td><td>4–5 weeks</td></tr>
+<tr><td>8</td><td>Ten Day Kitchen</td><td>Kitchen job type, kitchen mode, estimator, a login for his colleague</td><td>4 weeks</td></tr>
+<tr><td>9</td><td>More agents</td><td>Warranty follow-up, drawing checker, designer; Field retired</td><td>2–3 weeks each</td></tr>
+</table>
+<p class="small">Alongside from the start: the Ten Day Kitchen web page and its visualisations. QuickBooks posting stays with his assistant until a side-by-side test with his bookkeeper passes.</p>
+
+<h2>4. Timeline</h2>
+<table><tr><th style="width:24%">When</th><th>What happens</th></tr>
+<tr><td><b>Fri 8 January</b></td><td><b>First preview</b> of the iPhone app for Chris, on <b>demo data</b>. Working: sign-in, jobs, voice notes, receipt snap, site photos and snags (all safe offline). Everything else is shown as "coming". A "Report a problem" button sends his notes to the team.</td></tr>
+<tr><td>January</td><td>The brain and the web hub are built in parallel by two teams.</td></tr>
+<tr><td>About 5 February</td><td>Second preview: the Field screens and the new receipts flow, still on demo data.</td></tr>
+<tr><td>1–12 February</td><td>The brain runs in shadow alongside the laptop for 10 working days. Chris tries the web hub.</td></tr>
+<tr><td>Week of 15 February</td><td>Request to move his number submitted (takes up to about 4 weeks; lands on a weekday morning, about 8–19 March).</td></tr>
+<tr><td>1–12 March</td><td>Three switch-over rehearsals. Chris uses the app daily on the test site.</td></tr>
+<tr><td><b>Sun 21 March (target)</b></td><td><b>Switch-over</b>, then 10 working days with nothing going back to Field or the laptop, and a 2-week watch.</td></tr>
+</table>
+<div class="box warn"><b>Agreed: aim for 21 March</b>, with two phases overlapping in February (the brain's shadow run and Chris trying the web hub). If Chris's export or the lawyer's answer runs late, the date moves week for week (latest about 11 April).</div>
+
+<h2 class="pb">5. What we need from Chris, and when</h2>
+<table><tr><th style="width:18%">By</th><th>What</th></tr>
+<tr><td>21 Dec</td><td>Evan sends Chris's Claude the export request (read-only: the PRD, the assistant's setup and routines, including the receipts routine, the vault structure, Field record counts) and asks for Chris's latest PRD.</td></tr>
+<tr><td>4 Jan</td><td>The export and the PRD back.</td></tr>
+<tr><td>5 Jan</td><td>The Apple ID email Chris will use for TestFlight. Chris sets up his sign-in on the web first (a short guide will come).</td></tr>
+<tr><td>22 Jan</td><td>His yes to the shadow setup in his Cloudflare account; the lawyer's answer on privacy and call recording; approval of the app's access to his Microsoft 365 mail.</td></tr>
+<tr><td>29 Jan</td><td>He connects his accounts in the shadow setup himself; confirms the number move and Canadian rules; a Twilio account in the business's name.</td></tr>
+<tr><td>29 Jan</td><td>His yes to the early business-line service in his Cloudflare account.</td></tr>
+<tr><td>5 Feb</td><td>Twilio set up in his own account (test number, keys, Canada and US only). Carrier details for the number move (account number, PIN, service address, a recent bill); a second line (eSIM) ordered for his phone; iMessage, WhatsApp and sign-in codes moved off the old number.</td></tr>
+<tr><td>Week of 15 Feb</td><td>He signs the authorisation for the number move.</td></tr>
+<tr><td>26 Feb</td><td>About an hour to confirm how addresses map to jobs; the switch-over Sunday in his diary.</td></tr>
+<tr><td>Move day</td><td>He replies to his old carrier's approval text within 90 minutes, or the move is rejected.</td></tr>
+</table>
+<p>Also needed: <b>a 20-minute walkthrough before each release</b>.</p>
+
+<h2>6. Running costs (monthly, estimated)</h2>
+<table><tr><th>Item</th><th style="width:30%">Monthly</th></tr>
+<tr><td>Twilio number</td><td>about US$1</td></tr>
+<tr><td>Calls (about 1 hour in and 1 hour out a day)</td><td>about US$61</td></tr>
+<tr><td>Texts (about 1,000 each way)</td><td>about US$25</td></tr>
+<tr><td>Voice for the office manager (2 hours a day)</td><td>about US$120 (+US$60 per extra hour a day)</td></tr>
+<tr><td><b>Subtotal</b></td><td><b>about US$207–213</b></td></tr>
+<tr><td>AI for the brain's routines</td><td>measured during the shadow run</td></tr>
+</table>
+<p class="small">Today's assistant costs about CA$200–300 a month. Plan on the total going up, not down. Still to confirm: any fee to move the number, the phone's new line, Cloudflare and app-build plan fees.</p>
+
+<h2>7. Main risks and how we handle them</h2>
+<ul>
+<li><b>Late export or legal answer</b>: the date moves. Ask early; the foundations phase runs without them.</li>
+<li><b>Parts of the assistant that only work on a Mac</b> (for example iMessage): keep a Mac just for that part.</li>
+<li><b>The number move is rejected or delayed</b>: it only forwards to his phone until switch-over, and carrier forwarding is the fallback.</li>
+<li><b>Personal texts on the moved number</b>: filtered out before anything reads them; he moves personal contacts to his phone's new number.</li>
+<li><b>Switch-over disrupts his day</b>: shadow running, three rehearsals, and 10 days where he can fall back to the laptop and Field.</li>
+<li><b>Money or records converted wrongly</b>: totals reconciled table by table; addresses mapped with Chris's help.</li>
+<li><b>Agent calls become annoying</b>: quiet hours, urgency levels and a daily cap, and he can switch them to notifications.</li>
+</ul>
+
+<h2>8. Rules throughout</h2>
+<ul>
+<li>Nothing is sent to a client or trade without Chris pressing send. Agents only ever call Chris.</li>
+<li>Nothing goes live in Chris's account without his yes. Live Field isn't touched until he agrees.</li>
+<li>Everything is tested on Evan's test site first, and every change is reviewed before it ships.</li>
+</ul>
+
+<div class="box"><b>To agree together:</b> (1) The dates in section 5 work for Chris. (2) Anything in Chris's own roadmap (PRD) that should change the order, such as the client portal, trade pages, and later sales or franchise users.</div>
+</body></html>
